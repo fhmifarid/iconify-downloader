@@ -1,3 +1,5 @@
+
+
 # ![Iconify Downloader](.github/banner.svg)
 
 [![CI](https://github.com/fhmifarid/iconify-downloader/actions/workflows/ci.yml/badge.svg)](https://github.com/fhmifarid/iconify-downloader/actions/workflows/ci.yml)
@@ -141,7 +143,7 @@ Issues and PRs are welcome.
 - Read [CONTRIBUTING.md](CONTRIBUTING.md)
 - Keep changes focused and type-safe
 - Prefer small, reviewable PRs
-- Run typecheck before submitting
+- Run lint (`pnpm lint`) and typecheck before submitting
 
 ## Security
 Please review [SECURITY.md](SECURITY.md) for reporting guidelines.
